@@ -2,7 +2,17 @@
 
 Many files in a Linux filesystem have special purposes. Some are used to query information about the system.
 
-- `/proc/version`: Linux version information
-- `/proc/cpuinfo`: Processor information
+## The `/etc` directory
 
-- `/etc/hosts`: contains a list of pairs IP NAME that can be used to assciate (locally) names to addresses 
+- `/etc/hosts`: contains a list of pairs IP NAME that can be used to assciate (locally) names to addresses
+
+## The `/proc` directory
+
+- `/proc/cpuinfo`: Processor information
+- `/proc/meminfo`: Memory information
+- `/proc/NNN`: Directory containing information about the process with id `NNN`
+- `/proc/self`: Directory containing information about the current process
+- `/proc/version`: Linux version information
+
+## The `/sys/ directory
+- `/sys/devices/`: Contains directories for various devices
