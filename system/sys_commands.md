@@ -29,3 +29,18 @@ Options
 ### `mount`
 
 Mount a filesystem
+
+## Logging commands
+
+### `journalctl`
+
+Query the system journal
+
+- `--system`, `--user` show messages from kernel services or current user
+
+## User and Groups commands
+See also [User Commands](../users/users_commands.md)
+
+### `chage`
+
+Change user password expiry information
